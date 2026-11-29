@@ -146,3 +146,10 @@ DarkSpotlight
 
 .. image:: https://user-images.githubusercontent.com/11020991/48978302-9ccc0600-f0ba-11e8-8b1e-8bef30020bc5.png
     :align: center
+
+
+FrostedSpotlight
+----------------
+
+`LuuKhoaHoc <https://github.com/LuuKhoaHoc>`_ shared the
+`FrostedSpotlight theme <https://github.com/LuuKhoaHoc/keypirinha-frosted-spotlight>`_.
